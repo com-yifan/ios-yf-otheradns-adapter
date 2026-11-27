@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
   spec.name = 'YFCQAdSDK'
-  spec.version = '7.0.2.17'
+  spec.version = '7.0.7.01'
   spec.summary = 'CQAdSDK iOS advertising mediation SDK.'
   spec.description = <<-DESC
     CQAdSDK provides iOS advertising mediation capabilities and wraps supported

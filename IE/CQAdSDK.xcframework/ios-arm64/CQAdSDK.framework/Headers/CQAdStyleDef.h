@@ -9,6 +9,14 @@
 #ifndef CQAdStyleDef_h
 #define CQAdStyleDef_h
 
+// 普通构建保持远程标识逻辑；定制构建在临时源码中注入品牌资源名。
+#ifndef CQAD_CUSTOM_BRAND
+#define CQAD_CUSTOM_BRAND 0
+#endif
+#ifndef CQAD_CUSTOM_BRAND_LOGO
+#define CQAD_CUSTOM_BRAND_LOGO @"cqad_custom_logo"
+#endif
+
 FOUNDATION_EXPORT NSBundle * _Nullable CQAdResourceBundle(void);
 FOUNDATION_EXPORT NSString * _Nullable CQAdResourcePath(NSString *name, NSString *type);
 //跳过按钮位置
@@ -41,6 +49,7 @@ typedef NS_ENUM(NSUInteger, CQAdStyle) {
     CQAdStyle_Flow_Feed = 116,//翼支付信息流
     CQAdStyle_Flow_Border_Feed = 117,//翼支付信息流带边框
     CQAdStyle_Banner3 = 125,//翼支付banner带关闭
+    CQAdStyle_Feed_Detail = 601,//信息流大图，仅详情按钮可点击
 };
 
 

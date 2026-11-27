@@ -23,6 +23,8 @@ FOUNDATION_EXPORT NSString * const CQAdAdapterParamAdSizeKey;
 /// UIView：开屏底部自定义视图；需要参与素材加载的 ADN 应在加载阶段读取。
 FOUNDATION_EXPORT NSString * const CQAdAdapterParamSplashBottomViewKey;
 FOUNDATION_EXPORT NSString * const CQAdAdapterParamAdCountKey;
+/// NSString：本次原生物料的自渲染标识地址，仅由支持换标的 Adapter 使用。
+static NSString * const CQAdAdapterParamSelfRenderIconKey = @"selfRenderIcon";
 FOUNDATION_EXPORT NSString * const CQAdAdapterParamVideoMutedKey;
 /// NSNumber<BOOL>：是否允许用户点击视频视图切换播放／暂停，默认 NO。
 FOUNDATION_EXPORT NSString * const CQAdAdapterParamVideoUserControlEnabledKey;

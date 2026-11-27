@@ -16,6 +16,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 + (nullable NSString *)templateIcon;
 + (nullable NSString *)selfRenderIcon;
+/// 优先使用指定广告源图标；api 未配置时回退全局图标，其他广告源不回退。
 + (nullable NSString *)templateIconForSDKName:(NSString *)sdkName;
 + (nullable NSString *)selfRenderIconForSDKName:(NSString *)sdkName;
 

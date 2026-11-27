@@ -14,6 +14,8 @@ typedef NS_ENUM(NSInteger, CQAdAdapterAPIVersion) {
 FOUNDATION_EXPORT NSString * const CQAdAdapterInitConfigDeviceIdentifierKey;
 /// 后台 sdkConfig 下发的模板广告 logo URL（按 ADN）。
 FOUNDATION_EXPORT NSString * const CQAdAdapterInitConfigTemplateIconKey;
+/// 当前 ADN 的自渲染标识地址；与模板图标独立，由需要换标的 Adapter 使用。
+static NSString * const CQAdAdapterInitConfigSelfRenderIconKey = @"CQAdAdapterSelfRenderIcon";
 FOUNDATION_EXPORT NSString * const CQAdAdapterPrivacyLimitProgrammaticAdsKey;
 FOUNDATION_EXPORT NSString * const CQAdAdapterPrivacyDisableLocationKey;
 FOUNDATION_EXPORT NSString * const CQAdAdapterPrivacyLongitudeKey;
