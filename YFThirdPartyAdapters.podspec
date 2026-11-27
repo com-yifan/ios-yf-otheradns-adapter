@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'YFThirdPartyAdapters'
-  s.version          = '6.1.6.0'
+  s.version          = '6.1.7.0'
   s.summary          = 'YF third-party advertising network adapters'
   s.description      = <<-DESC
     A collection of YF third-party advertising network adapters. Install the
@@ -17,15 +17,13 @@ Pod::Spec.new do |s|
   s.platform         = :ios, '11.0'
   s.static_framework = true
 
-  s.default_subspecs = 'GE', 'IE', 'IN', 'JC', 'KF', 'KY', 'NAL', 'NC', 'UW', 'XU', 'ZD'
+  s.default_subspecs = 'GE', 'IE', 'IN', 'JC', 'NAL', 'NC', 'UW', 'XU', 'ZD'
 
   {
     'GE' => 'YFAdsGEAdapter',
     'IE' => 'YFAdsIEAdapter',
     'IN' => 'YFAdsINAdapter',
     'JC' => 'YFAdsJCAdapter',
-    'KF' => 'YFAdsKFAdapter',
-    'KY' => 'YFAdsKYAdapter',
     'NAL' => 'YFAdsNALAdapter',
     'NC' => 'YFAdsNCAdapter',
     'UW' => 'YFAdsUWAdapter',
